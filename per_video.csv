@@ -1,40 +1,22 @@
 configuration,id,lang,duration_s,common,exported,raw_s,estimated_net_s,predictions,reference_count,exact_count
-SubSpeechFlow v6/v5,11f093dd92cce2,es,262,1,1,60.7298,28.6888,96,96,95
-SubSpeechFlow v6/v5,2c11e319ab413f,el,325,0,1,74.8451,43.2171,120,121,107
-SubSpeechFlow v6/v5,2c2eeaa5c46555,en,224,1,1,48.8826,20.2496,79,80,78
-SubSpeechFlow v6/v5,445c196ac923c8,zh,224,1,1,54.5508,22.2368,80,80,70
-SubSpeechFlow v6/v5,511b0f462d6096,ko,12,0,1,4.1707,3.3927,0,0,0
-SubSpeechFlow v6/v5,58b3a92d188e7a,es,12,0,1,5.9234,5.0244,0,0,0
-SubSpeechFlow v6/v5,8cabd23e27c435,en,12,1,1,32.6991,4.4181,1,0,0
-SubSpeechFlow v6/v5,9721452bdfc0e3,ja,12,0,1,34.3013,6.0043,2,0,0
-SubSpeechFlow v6/v5,a39d0fd7033ad3,en,224,1,1,51.6757,23.4977,79,80,78
-SubSpeechFlow v6/v5,a67a06a323d08e,ko,325,1,1,63.2947,31.1207,121,121,102
-SubSpeechFlow v6/v5,afd0f3698484a8,ja,262,1,1,64.4488,31.6018,96,96,91
-SubSpeechFlow v6/v5,bc45decbc12a58,es,262,1,1,58.5118,27.2708,96,96,95
-SubSpeechFlow v6/v5,c7cccab74e8916,zh,12,1,1,35.6082,6.1072,2,0,0
-SubSpeechFlow v6/v5,c8a8d48c70a786,ko,325,1,1,58.8378,29.5068,121,121,98
-SubSpeechFlow v6/v5,d9f23cbe8967ea,ja,262,1,1,58.2973,30.5213,96,96,90
-SubSpeechFlow v6/v5,e72a74f710e980,zh,224,1,1,55.7312,23.2082,80,80,68
-SubSpeechFlow v6/v5,e8cd69bc4c55e0,el,325,0,1,74.3602,42.1922,120,121,109
-SubSpeechFlow v6/v5,f7c73521987e9e,el,12,1,1,3.8642,3.1122,0,0,0
-SubSpeechFlow AB2CR+zhv1,11f093dd92cce2,es,262,1,1,54.3636,26.2256,96,96,95
-SubSpeechFlow AB2CR+zhv1,2c11e319ab413f,el,325,0,1,77.6519,44.3109,121,121,110
-SubSpeechFlow AB2CR+zhv1,2c2eeaa5c46555,en,224,1,1,53.3081,19.1921,79,80,79
-SubSpeechFlow AB2CR+zhv1,445c196ac923c8,zh,224,1,1,47.8361,19.4711,80,80,72
-SubSpeechFlow AB2CR+zhv1,511b0f462d6096,ko,12,0,1,13.8329,12.2309,0,0,0
-SubSpeechFlow AB2CR+zhv1,58b3a92d188e7a,es,12,0,1,5.7749,4.4169,0,0,0
-SubSpeechFlow AB2CR+zhv1,8cabd23e27c435,en,12,1,1,37.6105,4.5495,1,0,0
-SubSpeechFlow AB2CR+zhv1,9721452bdfc0e3,ja,12,0,1,6.0247,4.6337,0,0,0
-SubSpeechFlow AB2CR+zhv1,a39d0fd7033ad3,en,224,1,1,49.2455,19.6985,81,80,80
-SubSpeechFlow AB2CR+zhv1,a67a06a323d08e,ko,325,1,1,78.4701,44.8701,121,121,100
-SubSpeechFlow AB2CR+zhv1,afd0f3698484a8,ja,262,1,1,58.642,25.717,96,96,91
-SubSpeechFlow AB2CR+zhv1,bc45decbc12a58,es,262,1,1,54.2285,24.4505,97,96,95
-SubSpeechFlow AB2CR+zhv1,c7cccab74e8916,zh,12,1,1,34.9524,5.6634,2,0,0
-SubSpeechFlow AB2CR+zhv1,c8a8d48c70a786,ko,325,1,1,72.8045,40.6045,121,121,94
-SubSpeechFlow AB2CR+zhv1,d9f23cbe8967ea,ja,262,1,1,53.3832,24.8812,95,96,93
-SubSpeechFlow AB2CR+zhv1,e72a74f710e980,zh,224,1,1,52.9122,20.4742,80,80,71
-SubSpeechFlow AB2CR+zhv1,e8cd69bc4c55e0,el,325,0,1,69.8467,37.5557,121,121,110
-SubSpeechFlow AB2CR+zhv1,f7c73521987e9e,el,12,1,1,7.1754,5.8234,0,0,0
+SubSpeechFlow,11f093dd92cce2,es,262,1,1,60.7298,28.6888,96,96,95
+SubSpeechFlow,2c11e319ab413f,el,325,0,1,74.8451,43.2171,120,121,107
+SubSpeechFlow,2c2eeaa5c46555,en,224,1,1,48.8826,20.2496,79,80,78
+SubSpeechFlow,445c196ac923c8,zh,224,1,1,54.5508,22.2368,80,80,70
+SubSpeechFlow,511b0f462d6096,ko,12,0,1,4.1707,3.3927,0,0,0
+SubSpeechFlow,58b3a92d188e7a,es,12,0,1,5.9234,5.0244,0,0,0
+SubSpeechFlow,8cabd23e27c435,en,12,1,1,32.6991,4.4181,1,0,0
+SubSpeechFlow,9721452bdfc0e3,ja,12,0,1,34.3013,6.0043,2,0,0
+SubSpeechFlow,a39d0fd7033ad3,en,224,1,1,51.6757,23.4977,79,80,78
+SubSpeechFlow,a67a06a323d08e,ko,325,1,1,63.2947,31.1207,121,121,102
+SubSpeechFlow,afd0f3698484a8,ja,262,1,1,64.4488,31.6018,96,96,91
+SubSpeechFlow,bc45decbc12a58,es,262,1,1,58.5118,27.2708,96,96,95
+SubSpeechFlow,c7cccab74e8916,zh,12,1,1,35.6082,6.1072,2,0,0
+SubSpeechFlow,c8a8d48c70a786,ko,325,1,1,58.8378,29.5068,121,121,98
+SubSpeechFlow,d9f23cbe8967ea,ja,262,1,1,58.2973,30.5213,96,96,90
+SubSpeechFlow,e72a74f710e980,zh,224,1,1,55.7312,23.2082,80,80,68
+SubSpeechFlow,e8cd69bc4c55e0,el,325,0,1,74.3602,42.1922,120,121,109
+SubSpeechFlow,f7c73521987e9e,el,12,1,1,3.8642,3.1122,0,0,0
 FlowOCR 1.3.0,11f093dd92cce2,es,262,1,1,20.8768,19.9344,90,96,78
 FlowOCR 1.3.0,2c11e319ab413f,el,325,0,0,26.9311,25.9886,0,121,0
 FlowOCR 1.3.0,2c2eeaa5c46555,en,224,1,1,18.6702,17.7277,74,80,62

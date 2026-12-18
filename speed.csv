@@ -1,8 +1,6 @@
 configuration,subset,files,duration_s,historical_first_load_s,raw_s,estimated_net_s,estimated_speed_common_x
-SubSpeechFlow v6/v5,identical,18,3316,27.588,840.73,381.37,
-SubSpeechFlow v6/v5,common,13,2630,27.588,647.13,281.54,9.341
-SubSpeechFlow AB2CR+zhv1,identical,18,3316,28.86,828.06,384.77,
-SubSpeechFlow AB2CR+zhv1,common,13,2630,28.86,654.93,281.62,9.339
+SubSpeechFlow,identical,18,3316,27.588,840.73,381.37,
+SubSpeechFlow,common,13,2630,27.588,647.13,281.54,9.341
 FlowOCR 1.3.0,identical,18,3316,0.83,320.33,303.68,
 FlowOCR 1.3.0,common,13,2630,0.83,224.93,212.88,12.354
 SubLift CUDA,identical,18,3316,0.65,315.18,303.73,
