@@ -20,7 +20,7 @@ SubSpeechBench 收录 29 部带原声的完整视频，涵盖烹饪、汽车评�
 
 | 项目 | 上游仓库 | 本次测试配置 |
 |---|---|---|
-| SubSpeechFlow | 未开源 | 1.9.0 同一版本，分别关闭和开启语音辅助。Paddle 检测、Qwen 识读，语音辅助使用 FireRedASR2 / Whisper large-v3。 |
+| SubSpeechFlow | 本项目团队自研 | 纯视觉与语音辅助（+ ASR）两种模式。 |
 | FlowOCR | [caca2331/FlowOCR](https://github.com/caca2331/FlowOCR) | 1.3.0，CUDA 推理，韩语使用对应模型。 |
 | SubLift | [Hudea/SubLift](https://github.com/Hudea/SubLift) | 基于 [062ba279](https://github.com/Hudea/SubLift/commit/062ba279d410c60ac92a8af9e51eb3128ce7ce33) 的 CUDA 适配构建。29 份结果已保存，退出阶段发生 CUDA 异常。 |
 | WeSubtitle GPU | [wenet-e2e/wesubtitle](https://github.com/wenet-e2e/wesubtitle) | PP-OCRv5 mobile 转 ONNX Runtime CUDA，每三帧采一帧。10 部空裁剪失败，按空预测计分，不报全量倍速。 |
