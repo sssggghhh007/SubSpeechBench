@@ -116,10 +116,9 @@ def compute(refs, gaps, prediction, pairs, norm):
         y = norm(p["text"]) if p else ""
         eq = bool(p and x == y)
         multi = len(r["lines"]) > 1
-        ontime = bool(
-            p
-            and max(abs(p["s"] - r["start_ms"]), abs(p["e"] - r["end_ms"])) <= 100.00001
-        )
+        start_ok = bool(p and abs(p["s"] - r["start_ms"]) <= 100.00001)
+        end_ok = bool(p and abs(p["e"] - r["end_ms"]) <= 100.00001)
+        ontime = start_ok and end_ok
         fmt = bool(
             p
             and [norm(s) for s in p["text"].replace("｜", "\n").splitlines()]
@@ -135,6 +134,8 @@ def compute(refs, gaps, prediction, pairs, norm):
             multi_exact=int(multi and eq),
             multiline_layout=int(multi and fmt),
             timed=int(r["timing_score"]),
+            start100=int(r["timing_score"] and start_ok),
+            end100=int(r["timing_score"] and end_ok),
             time100=int(r["timing_score"] and ontime),
             joint=int(r["timing_score"] and eq and ontime),
         )
@@ -221,6 +222,8 @@ def summary(counts):
         cfound=div(c["exact"], c["matched"]),
         aligned_cer=div(c["edits"], c["chars"]),
         transcript_cer=div(c["transcript_edits"], c["chars"]),
+        start100=div(c["start100"], c["timed"]),
+        end100=div(c["end100"], c["timed"]),
         time100=div(c["time100"], c["timed"]),
         joint100=div(c["joint"], c["timed"]),
         multi_exact=div(c["multi_exact"], c["multi"]),
