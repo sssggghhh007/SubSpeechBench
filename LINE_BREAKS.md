@@ -1,5 +1,7 @@
 # SubSpeechBench 2.0 | Check line breaks separately from text
 
+[Hugging Face benchmark kit](https://huggingface.co/datasets/sssggghhh/SubSpeechBench) · Browse the source index and compare 145 per-video results.
+
 A player can display all the right words while losing the original line break. We track both outcomes in [SubSpeechBench 2.0](https://github.com/sssggghhh007/SubSpeechBench). This note shows how to audit the size of the layout evaluation using just the repository and how to design a minimal test for your subtitle exporter.
 
 ## Count the cues eligible for layout scoring
