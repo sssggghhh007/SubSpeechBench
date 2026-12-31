@@ -4,6 +4,8 @@
 
 **原生硬字幕提取评测集** · 29 部视频 · 约 6 小时 9 分 · 4 种语言 · 8,442 条参考字幕
 
+**[Hard v1 · 困难版生成与评分](hard/README.md)**　选取其中 14 部整片（2 小时 49 分 44 秒），模拟翻录、扫描线、低反差和图文干扰。保留原声与原字幕，支持同片前后对照。下方榜单仍为原版 29 部成绩。
+
 SubSpeechBench 收录 29 部带原声的完整视频，涵盖烹饪、汽车评测、新闻访谈、旅行、讲座和德语教学节目。字幕在发行时就已嵌入画面，主要位于固定区域。片中的台标、姓名条、路牌和背景文字均来自原片，没有另加水印、烧录字幕或替换音轨。参考答案来自发行方或原数据集提供的独立字幕轨。
 
 A multilingual benchmark for extracting burned-in subtitles from full videos. Compare text accuracy, missed cues, subtitle timing and throughput.
@@ -172,6 +174,8 @@ python score.py rebuilt predictions output.json
 [评分脚本](score.py)的结果分为 all、by_language 和 videos。已发布的[质量统计](quality.csv)、[耗时统计](speed.csv)和[逐片记录](per_video.csv)中，比率以小数表示（如 0.95 表示 95%，CER 可超过 1），时间列以秒为单位，空值表示不适用或未取得。文件指纹见 [SHA256SUMS](SHA256SUMS)。
 
 ## English guide
+
+**[Hard v1](hard/README.md#english-quick-start)** is an optional paired robustness track: 14 of the same videos, 3,447 cues, original audio and deterministic visual impairments. Run `python hard/build.py rebuilt hard-v1` after rebuilding 2.0.
 
 SubSpeechBench 2.0 evaluates native burned-in subtitle extraction from full videos. It includes 29 videos, four languages, five script-language groups and 8,442 reference cues. We report exact-cue accuracy, missed cues, character precision and recall, timestamp accuracy (±100 ms), joint text-and-time accuracy, and runtime. Source media and subtitle tracks are not redistributed; users should verify licensing before obtaining and rebuilding materials.
 
