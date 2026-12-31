@@ -39,6 +39,8 @@ Lite 的整条正确率和处理速度最高。完整版的双端达标率更高
 | SubSpeechFlow | 72.43% | 19.25% | 74.84% | 82.61% | 62.74% | 58.68% | 0.115 | 8.70× |
 | SubSpeechFlow-Lite | 69.65% | 21.72% | 26.33% | 72.88% | 57.06% | 53.44% | 0.049 | 20.43× |
 
+**为什么极难版反而更快？** Lite 处理同一批 16 部原片为 **12.94×**，处理预先降至 288–360p、转为 H.264 的极难版为 **20.43×**。水印和滚动文字让识别更难，但低分辨率输入减少了解码等待和检测耗时。约 93% 的净节时来自 4 部原为 4K 的视频。倍速不含预先转码和模型加载时间，不能与原版 29 部的 10.03× 直接比较，也不代表算法本身提速。[同片耗时明细](extreme/README.md#lite-同片测速)
+
 两组都保留原声、未启用 ASR。完整版少输出 2,711 条未匹配段，字精确率比 Lite 高 48.51 个百分点。此组用于开发回归，不是独立盲测。[分语种、首载和连续耗时](extreme/README.md)
 
 完整版在原版榜单使用最近一次跑满 29 部的实测配置。极难版使用更新的完整版配置，尚无该配置的原版全量成绩。两个榜单分别计分，不用部分复测或缓存回放补齐。
@@ -192,6 +194,8 @@ python score.py rebuilt predictions output.json
 [评分脚本](score.py)的结果分为 all、by_language 和 videos。已发布的[质量统计](quality.csv)、[耗时统计](speed.csv)和[逐片记录](per_video.csv)中，比率以小数表示（如 0.95 表示 95%，CER 可超过 1），时间列以秒为单位，空值表示不适用或未取得。文件指纹见 [SHA256SUMS](SHA256SUMS)。
 
 ## English guide
+
+**Speed note.** Lite ran at 12.94× on the same 16 originals and 20.43× on their pre-encoded 288–360p H.264 derivatives. Lower input and detection costs outweighed extra OCR work. Four originally 4K titles accounted for about 93% of the time saved. These rates exclude video preparation and model loading; the 29-video baseline uses a different selection.
 
 Build the authorized 2.0 originals first. Run `python extreme/build.py rebuilt extreme-v2` for the 16-video stress test or `python audio/build.py rebuilt audio-hour` for 11 speech-alignment clips. See [Extreme v2](extreme/README.md) and [Audio Hour v1](audio/README.md). These are overlapping tracks, not additional independent footage. The full system on the original leaderboard is the latest complete 29-video run, not the configuration tested on Extreme.
 

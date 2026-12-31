@@ -52,6 +52,21 @@ python extreme/score_extreme.py extreme-v2 predictions extreme-results.json
 
 NVIDIA DGX Spark 分时独占，模型批内复用，原声保留、关闭 ASR。连续耗时扣除实测加载，不含制作和离线打分。两者跑满 16 部。开发中分析过同批视频，属回归测试。完整版使用此集最新完整实测配置，主榜使用另一套已测配置。没有在本集重测其他项目。
 
+### Lite 同片测速
+
+比较同一组 16 部视频、同一版 Lite。极难版的文字干扰更多，但输入已预先降至 288–360p 并转为 H.264。表中按**原片分辨率**分组，倍速 = 组内视频总时长 ÷ 组内净处理时间。预先制作极难版、加载模型和离线评分均不计入。
+
+| 原片分辨率 | 部数 | 原片净耗时 | 极难版净耗时 | 原片倍速 | 极难版倍速 |
+|---|---:|---:|---:|---:|---:|
+| 4K | 4 | 412.03 s | 127.38 s | 6.82× | 22.07× |
+| 1080p | 6 | 333.71 s | 330.65 s | 18.58× | 18.75× |
+| 360p | 6 | 89.30 s | 70.83 s | 20.07× | 25.31× |
+| **合计** | **16** | **835.04 s** | **528.86 s** | **12.94×** | **20.43×** |
+
+总计节省 306.18 秒，其中 284.65 秒（约 93%）来自 4 部原为 4K 的视频。1080p 组的总耗时几乎不变。原版 29 部的 10.03× 包含另外 13 部，不能作为这组的同片基线。
+
+两次采样分别为 86,417 和 86,418 帧。极难版读到的候选文字行从 38,384 增至 62,912，文字识别累计耗时从 280.53 秒升至 417.86 秒；输入等待从 254.82 秒降至 50.31 秒，检测从 352.14 秒降至 198.90 秒。各阶段并行，不能直接加减这些分项来计算总耗时。分辨率、编码和干扰同时改变，不能把差值归为算法升级或某一项处理的独立收益。
+
 Lite 有 4,071 条额外预测，完整版为 1,360 条。整条命中只看参考，字精确率还会惩罚额外输出。韩语只有一部，完整版的整条正确率低于 Lite；总体提升不代表每组都提升。
 
 [按语言汇总](quality.csv) · [逐片 32 行](per_video.csv) · [计分规则](../README.md#评分方法)
@@ -92,5 +107,7 @@ Lite 有 4,071 条额外预测，完整版为 1,360 条。整条命中只看参�
 | SubSpeechFlow-Lite | 50.15% | 33.83% | 33.91% | 67.27% | 55.38% | 55.70% | 44.62% | 36.39% | — |
 
 ## English
+
+Lite throughput rose from 12.94× to 20.43× on the same 16 titles. Pre-encoding at 288–360p in H.264 reduced input wait and detection costs despite more OCR work. The four originally 4K videos accounted for about 93% of net time saved. Video preparation and model loading are excluded. This is not an algorithm speedup.
 
 Build from authorized 2.0 sources using the commands above. The visual stressors are synthetic negatives; the burned-in dialogue, original audio and reference clock are preserved. Use only matching titles to measure robustness. The two systems ran separately on DGX Spark without ASR. This is a development regression set, not an unseen test. Third-party media and subtitle text are not included.
