@@ -26,6 +26,17 @@
 
 此步骤只处理选中的 14 部整片，不改原版。需要 FFmpeg 和 ffprobe，详见[画面处理、断点继续和配对评分](../hard/README.md)。
 
+## 继续生成极难版或语音对齐版
+
+从仓库根目录按需执行，均使用上面的原版 rebuilt，不依赖 Hard v1：
+
+~~~bash
+python extreme/build.py rebuilt extreme-v2
+python audio/build.py rebuilt audio-hour
+~~~
+
+[极难版依赖与评分](../extreme/README.md) · [语音时间标签与切分说明](../audio/README.md)。仓库对外仅提供时间索引，不含字幕正文；三项扩展均不计入原版时长。
+
 ## 评测约定
 
 - 仅把视频交给被测工具。关闭自动加载同名外挂字幕，隔离参考文件；纯视觉与原声辅助分开报。速度按完整输入计，注明首载和连续处理时间。
