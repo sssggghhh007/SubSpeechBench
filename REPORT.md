@@ -1,5 +1,7 @@
 # SubSpeechBench · 原版 2.0 评测报告
 
+[English version](REPORT.en.md)
+
 完整版在原版榜单使用最近一次跑满 29 部的实测配置。极难版使用更新的完整版配置，尚无该配置的原版全量成绩。两个榜单分别计分，不用部分复测或缓存回放补齐。 [极难版另表](extreme/README.md) · [语音边界评测](audio/README.md)
 
 ## 1. 全部 29 部视频

@@ -1,5 +1,7 @@
 # SubSpeechBench 2.0 · 署名与权利说明
 
+[English version](NOTICE.en.md)
+
 Copyright 2026 SubSpeechBench contributors. 本仓库的自有脚本、原创筛选规则和评测报告按 Apache License 2.0 发布。清单中的第三方名称、链接及校验信息用于定位作品，未获得的新权利不会因清单发布而产生。工具名称归各自权利人所有，本测试不代表上游官方结论。
 
 ## Wikimedia Commons 的 7 部视频

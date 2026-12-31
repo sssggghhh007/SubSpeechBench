@@ -1,5 +1,7 @@
 # SubSpeechBench · 原生硬字幕提取与语音对齐
 
+**[English guide and results](README.en.md)** · [Rebuild](rebuild/README.en.md) · [Metrics](REPORT.en.md#metrics) · [Extreme](extreme/README.en.md) · [Audio Hour](audio/README.en.md)
+
 [GitHub](https://github.com/sssggghhh007/SubSpeechBench) · [ModelScope](https://modelscope.cn/datasets/sssggghhh/SubSpeechBench) · [Hugging Face](https://huggingface.co/datasets/sssggghhh/SubSpeechBench) · [更新日志](CHANGELOG.md) · [完整报告](REPORT.md)
 
 SubSpeechBench 收录 29 部带原声的完整视频，涵盖烹饪、汽车评测、新闻访谈、旅行、讲座和德语教学节目。字幕在发行时就已嵌入画面，主要位于固定区域。片中的台标、姓名条、路牌和背景文字均来自原片，没有另加水印、烧录字幕或替换音轨。参考答案来自发行方或原数据集提供的独立字幕轨。
